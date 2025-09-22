@@ -1,0 +1,102 @@
+[
+  {
+    "filename": "CELEX_32023R1230_EN_TXT.pdf",
+    "title": "Regulation (EU) 2023/1230 on machinery (Official Journal)",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32023R1230"
+  },
+  {
+    "filename": "oem-sp123_-en-p.pdf",
+    "title": "Rockwell — A Guide to the Machinery Regulation (EU) 2023/1230",
+    "url": "https://literature.rockwellautomation.com/idc/groups/literature/documents/sp/oem-sp123_-en-p.pdf"
+  },
+  {
+    "filename": "osha3170.pdf",
+    "title": "OSHA 3170 — Safeguarding Equipment and Protecting Employees from Amputations",
+    "url": "https://www.osha.gov/sites/default/files/publications/osha3170.pdf"
+  },
+  {
+    "filename": "special_information_guide_for_safe_machinery_en_im0014678.pdf",
+    "title": "SICK — Guide for Safe Machinery: Six Steps to a Safe Machine",
+    "url": "https://www.sick.com/media/docs/8/78/678/special_information_guide_for_safe_machinery_en_im0014678.pdf"
+  },
+  {
+    "filename": "safebk-rm002_-en-p.pdf",
+    "title": "Rockwell — Machinery SafeBook 5",
+    "url": "https://literature.rockwellautomation.com/idc/groups/literature/documents/rm/safebk-rm002_-en-p.pdf"
+  },
+  {
+    "filename": "EN_ISO_13849-1_2TLC172003B02002.pdf",
+    "title": "ABB — Safety in Control Systems according to EN ISO 13849-1",
+    "url": "https://search.abb.com/library/Download.aspx?DocumentID=2TLC172003B02002"
+  },
+  {
+    "filename": "sistema_cookbook1_end.pdf",
+    "title": "IFA — SISTEMA Cookbook 1",
+    "url": "https://www.dguv.de/medien/ifa/en/pra/softwa/sistema/kochbuch/sistema_cookbook1_end.pdf"
+  },
+  {
+    "filename": "rep0217e.pdf",
+    "title": "IFA — Functional safety of machine controls (Application of EN ISO 13849), IFA Report 2/2017e",
+    "url": "https://www.dguv.de/medien/ifa/en/pub/rep/pdf/reports-2019/report0217e/rep0217e.pdf"
+  },
+  {
+    "filename": "eaton-safety-manual-pu05907001z-en-us.pdf",
+    "title": "Eaton — Safety Manual (EN ISO 13849-1 and IEC 62061)",
+    "url": "https://www.eaton.com/content/dam/eaton/markets/machinebuilding/service-and-support/documents/eaton-safety-manual-pu05907001z-en-us.pdf"
+  },
+  {
+    "filename": "Safety Committee Handout 1 Machine Guarding.pdf",
+    "title": "SLAC — Machine Guarding Guideline",
+    "url": "https://www.tdi.texas.gov/pubs/videoresource/fsmachine.pdf"
+  },
+  {
+    "filename": "Machine-Safety-Brochure-Guide.pdf",
+    "title": "WorkSafe Queensland — Guide to Machinery and Equipment Safety",
+    "url": "https://www.worksafe.qld.gov.au/__data/assets/pdf_file/0011/20306/guidetomachinery-equipmentsafety.pdf"
+  },
+  {
+    "filename": "06 - Todd Dickey - IRSC 2022 (Introduction to Industrial Robot Safety ISO 10218 Parts 1 and 2).pdf",
+    "title": "Todd Dickey — Introduction to Industrial Robot Safety ISO 10218 Parts 1 and 2",
+    "url": "https://www.automate.org/userAssets/a3/events/file/06%20-%20Todd%20Dickey%20-%20IRSC%202022%20(Introduction%20to%20Industrial%20Robot%20Safety%20ISO%2010218%20Parts%201%20and%202).pdf"
+  },
+  {
+    "filename": "12-Franklin--RIA-IEEE_2019-05-19_v2.pdf",
+    "title": "Franklin/RIA — IEEE Standards Strategy Meeting on Robotics Safety",
+    "url": "https://www.ieee-ras.org/images/Standards_strategy_Meeting_19_May_2019/12-Franklin--RIA-IEEE_2019-05-19_v2.pdf"
+  },
+  {
+    "filename": "EN_TechnicalguideNo10_REVF.pdf",
+    "title": "ABB — Technical Guide No. 10: Functional Safety",
+    "url": "https://library.abb.com/d/3AUA0000048753"
+  },
+  {
+    "filename": "FULLTEXT01.pdf",
+    "title": "Research Paper — Safety in Industrial Automation Systems",
+    "url": "https://openresearch.amsterdam/nl/pdf/viewer?file=%2Fimage%2F2018%2F6%2F24%2Ffulltext01.pdf"
+  },
+  {
+    "filename": "Hokuyo-USA_-_A_Safety_Guide_to_Industrial_Robotics_Hazards_-_Whitepaper.pdf",
+    "title": "Hokuyo USA — A Safety Guide to Industrial Robotics Hazards",
+    "url": "https://www.hokuyo-usa.com/resources/whitepapers/a-safety-guide-to-industrial-robotics-hazards"
+  },
+  {
+    "filename": "Safety and functional safety, A general guide.pdf",
+    "title": "BlackBerry QNX — Functional Safety Ultimate Guide",
+    "url": "https://blackberry.qnx.com/content/dam/blackberry-qnx-com/en/ultimate-guides/functional-safety/functional-safety-ultimate-guide.pdf"
+  },
+  {
+    "filename": "sistema_cookbook5_en_2_0.pdf",
+    "title": "IFA — SISTEMA Cookbook 5: Safety Functions and Architecture",
+    "url": "https://www.dguv.de/medien/ifa/en/pra/softwa/sistema/kochbuch/sistema_cookbook5_en_2_0.pdf"
+  },
+  {
+    "filename": "tuev-rheinland-testing-of-industrial-machinery-flyer-2-en.pdf",
+    "title": "TÜV Rheinland — Testing of Industrial Machinery",
+    "url": "https://www.tuv.com/india/en/industrial-machinery.html"
+  },
+  {
+    "filename": "uk-mkg-practical-guide-en-GB-A4.pdf",
+    "title": "Schaeffler — Machine Safety Practical Guide",
+    "url": "https://www.schaeffler.com/remotemedien/media/_shared_media/08_media_library/01_publications/schaeffler_2/catalogue_1/downloads_6/stt_de_en.pdf"
+  }
+]
